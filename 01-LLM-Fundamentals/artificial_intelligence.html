@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artificial Intelligence - AI Learning</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  background: #f4f7fb;
+  color: #263449;
+}
+header {
+  background: #173b68;
+  color: white;
+  padding: 35px 20px;
+  text-align: center;
+}
+header h1 { margin: 0; }
+header p { color: #dbeafe; }
+main { max-width: 950px; margin: 25px auto; padding: 0 16px; }
+section {
+  background: white;
+  padding: 22px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #0000000d;
+}
+h2 { color: #174b83; }
+h3 { color: #245b91; }
+.example {
+  background: #eaf3ff;
+  border-left: 4px solid #3478c9;
+  padding: 12px 16px;
+  margin: 12px 0;
+}
+.diagram {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+.node {
+  background: #dceafe;
+  border: 2px solid #6b9bd5;
+  border-radius: 9px;
+  padding: 14px;
+  text-align: center;
+  min-width: 145px;
+  font-weight: bold;
+}
+.arrow { font-size: 24px; color: #3478c9; }
+.ai { background: #e0edff; }
+.ml { background: #c7ddff; }
+.dl { background: #a8cafa; }
+table { width: 100%; border-collapse: collapse; }
+th, td {
+  border: 1px solid #d8e0eb;
+  padding: 10px;
+  text-align: left;
+}
+th { background: #eaf3ff; }
+button {
+  background: #205b9a;
+  color: white;
+  border: 0;
+  border-radius: 7px;
+  padding: 11px 18px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+button:hover { background: #123e70; }
+.question { padding: 12px 0; border-bottom: 1px solid #eee; }
+.feedback { font-weight: bold; margin-top: 8px; }
+footer { text-align: center; padding: 25px; color: #65758b; }
+</style>
+</head>
+
+<body>
+<header>
+  <h1>Artificial Intelligence (AI)</h1>
+  <p>Chapter 01 | LLM Fundamentals | Topic 01</p>
+  <p>Learn AI concepts through practical software testing examples.</p>
+</header>
+
+<main>
+
+<section>
+  <h2>1. What is Artificial Intelligence?</h2>
+  <p>
+    Artificial Intelligence (AI) is a field of computer science
+    that focuses on creating systems capable of performing tasks
+    that normally require human intelligence.
+  </p>
+  <p>These tasks include:</p>
+  <ul>
+    <li>Learning from information</li>
+    <li>Understanding human language</li>
+    <li>Recognizing images and patterns</li>
+    <li>Solving problems</li>
+    <li>Making decisions</li>
+  </ul>
+  <div class="example">
+    <strong>QA Example:</strong>
+    An AI system can analyze a banking application requirement
+    and suggest positive, negative, and boundary test scenarios.
+  </div>
+</section>
+
+<section>
+  <h2>2. Real-world Applications of AI</h2>
+  <ul>
+    <li><strong>Voice assistants:</strong> Siri and Alexa understand voice commands.</li>
+    <li><strong>Recommendation systems:</strong> Netflix suggests movies.</li>
+    <li><strong>Chatbots:</strong> ChatGPT answers questions using natural language.</li>
+    <li><strong>Navigation:</strong> Maps applications help find routes.</li>
+    <li><strong>Fraud detection:</strong> Financial systems identify suspicious patterns.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>3. Relationship Between AI, ML and DL</h2>
+  <p>
+    Artificial Intelligence is the broader field. Machine Learning
+    is a subset of AI, and Deep Learning is a subset of Machine Learning.
+  </p>
+
+  <div class="diagram">
+    <div class="node ai">
+      Artificial Intelligence<br>(AI)
+      <div class="node ml" style="margin-top:12px">
+        Machine Learning<br>(ML)
+        <div class="node dl" style="margin-top:12px">
+          Deep Learning<br>(DL)
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h3>Artificial Intelligence</h3>
+  <p>Enables machines to perform tasks requiring human-like intelligence.</p>
+
+  <h3>Machine Learning</h3>
+  <p>Allows systems to learn patterns from data and make predictions.</p>
+  <div class="example">
+    <strong>QA Example:</strong>
+    Learning from historical defect data to predict which application
+    modules may have a higher risk of defects.
+  </div>
+
+  <h3>Deep Learning</h3>
+  <p>
+    Uses neural networks with multiple layers to learn complex patterns.
+  </p>
+  <div class="example">
+    <strong>QA Example:</strong>
+    Identifying visual differences between application screenshots.
+  </div>
+</section>
+
+<section>
+  <h2>4. AI vs Traditional Automation</h2>
+  <table>
+    <tr>
+      <th>Traditional Automation</th>
+      <th>AI-based System</th>
+    </tr>
+    <tr>
+      <td>Executes predefined instructions.</td>
+      <td>Can interpret natural-language input.</td>
+    </tr>
+    <tr>
+      <td>Follows programmed rules.</td>
+      <td>Can generate responses based on learned patterns.</td>
+    </tr>
+    <tr>
+      <td>Selenium clicks a login button.</td>
+      <td>An LLM can generate login test scenarios.</td>
+    </tr>
+    <tr>
+      <td>Requires scripts for specific tasks.</td>
+      <td>Can assist with different tasks based on prompts.</td>
+    </tr>
+  </table>
+  <div class="example">
+    <strong>Important:</strong>
+    AI and traditional automation can work together.
+    AI can generate or analyze test cases, while Selenium executes
+    browser interactions.
+  </div>
+</section>
+
+<section>
+  <h2>5. AI Applications in Software Testing</h2>
+  <ol>
+    <li>Test case generation from requirements.</li>
+    <li>Test case review and coverage analysis.</li>
+    <li>Test data generation.</li>
+    <li>Defect analysis and classification.</li>
+    <li>Automation failure analysis.</li>
+    <li>Risk-based testing suggestions.</li>
+  </ol>
+
+  <div class="example">
+    <strong>Practical scenario:</strong>
+    Requirement: A banking application should allow a user to
+    transfer money to another account.
+
+    <ul>
+      <li>Valid fund transfer</li>
+      <li>Insufficient account balance</li>
+      <li>Invalid beneficiary account</li>
+      <li>Zero transfer amount</li>
+      <li>Negative transfer amount</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>6. Interview Questions</h2>
+
+  <h3>Q1. What is Artificial Intelligence?</h3>
+  <p>
+    AI is the field of creating computer systems that can perform
+    tasks that typically require human intelligence.
+  </p>
+
+  <h3>Q2. Is Machine Learning a subset of AI?</h3>
+  <p>Yes. Machine Learning is a subset of Artificial Intelligence.</p>
+
+  <h3>Q3. Is every AI system based on Machine Learning?</h3>
+  <p>
+    No. Some AI systems use predefined rules and logic without
+    machine learning.
+  </p>
+
+  <h3>Q4. How can AI help a QA engineer?</h3>
+  <p>
+    AI can assist with test case generation, requirement analysis,
+    test data creation, defect analysis, and automation support.
+  </p>
+</section>
+
+<section>
+  <h2>7. Knowledge Check</h2>
+
+  <div class="question">
+    <p><strong>1. Which is a subset of AI?</strong></p>
+    <label><input type="radio" name="q1" value="a"> HTML</label><br>
+    <label><input type="radio" name="q1" value="b"> Machine Learning</label><br>
+    <label><input type="radio" name="q1" value="c"> Selenium</label>
+  </div>
+
+  <div class="question">
+    <p><strong>2. Which technology uses multi-layer neural networks?</strong></p>
+    <label><input type="radio" name="q2" value="a"> Deep Learning</label><br>
+    <label><input type="radio" name="q2" value="b"> Manual Testing</label><br>
+    <label><input type="radio" name="q2" value="c"> HTML</label>
+  </div>
+
+  <div class="question">
+    <p><strong>3. Which is an AI use case in QA?</strong></p>
+    <label><input type="radio" name="q3" value="a"> Only opening a browser</label><br>
+    <label><input type="radio" name="q3" value="b"> Generating test scenarios from requirements</label><br>
+    <label><input type="radio" name="q3" value="c"> Writing CSS only</label>
+  </div>
+
+  <button onclick="checkAnswers()">Check My Answers</button>
+  <p id="result" class="feedback" aria-live="polite"></p>
+</section>
+
+<section>
+  <h2>8. Key Takeaways</h2>
+  <ul>
+    <li>AI is the broader field.</li>
+    <li>ML is a subset of AI.</li>
+    <li>DL is a subset of ML.</li>
+    <li>AI can support multiple software testing activities.</li>
+    <li>AI-generated outputs must be validated by QA engineers.</li>
+  </ul>
+  <p><strong>Topic Status:</strong> Learning completed; practical validation in progress.</p>
+</section>
+
+</main>
+
+<footer>
+  AI QA Engineer Learning Repository | Chapter 01
+</footer>
+
+<script>
+function checkAnswers() {
+  const correct = { q1: "b", q2: "a", q3: "b" };
+  let score = 0;
+
+  for (const question in correct) {
+    const selected = document.querySelector(
+      'input[name="' + question + '"]:checked'
+    );
+    if (selected && selected.value === correct[question]) {
+      score++;
+    }
+  }
+
+  document.getElementById("result").textContent =
+    "Your score: " + score + " / 3";
+}
+</script>
+
+</body>
+</html>
